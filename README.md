@@ -47,7 +47,7 @@ I have a strong foundation in programming, analytical thinking, and software dev
 
 | Focus area | Skills from my resume |
 |---|---|
-| Programming | Python |
+| Programming | Python | Java | 
 | Artificial Intelligence | Machine Learning, Deep Learning, Generative AI |
 | Language Models | Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) |
 | Intelligent Systems | AI Agents, Multi-Agent Systems |
