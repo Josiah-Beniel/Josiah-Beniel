@@ -13,7 +13,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=19&duration=2600&pause=800&color=8D7CFF&center=true&vCenter=true&width=780&lines=Exploring+Generative+AI+%26+LLMs;Building+RAG-powered+applications;Designing+Multi-Agent+AI+Systems;Engineering+intelligent+real-world+solutions" alt="Animated AI engineering tagline" />
 
 [![GitHub](https://img.shields.io/badge/GITHUB-Explore-101020?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/Josiah-Beniel)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-101020?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://acesse.one/xtja1hw)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-101020?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/josiah-beniel-rj-47254532a?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Email](https://img.shields.io/badge/EMAIL-Contact-101020?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:rjjosiahbeniel@gmail.com)
 
 </div>
