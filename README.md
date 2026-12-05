@@ -109,11 +109,13 @@ A few additional public repositories from my account:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Josiah-Beniel&show_icons=true&hide_border=true&bg_color=101020&title_color=9D8CFF&text_color=D9D7EA&icon_color=47D7FF&rank_icon=github" alt="GitHub profile statistics" />
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Josiah-Beniel&theme=tokyonight" alt="GitHub contribution overview" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Josiah-Beniel&layout=compact&hide_border=true&bg_color=101020&title_color=9D8CFF&text_color=D9D7EA" alt="Most used languages" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Josiah-Beniel&theme=tokyonight" alt="Repository languages" />
 
-<img width="72%" src="https://streak-stats.demolab.com?user=Josiah-Beniel&hide_border=true&background=101020&ring=9D8CFF&fire=47D7FF&currStreakLabel=9D8CFF&sideLabels=D9D7EA&dates=9A98B2&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Josiah-Beniel&theme=tokyonight" alt="GitHub statistics" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Josiah-Beniel&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
