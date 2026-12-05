@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/fusion-ai-banner.png" width="100%" alt="Futuristic fusion AI neural network banner" />
+<div align="center">
+  <img src="./fusion-ai-banner.png"
+       width="100%"
+       alt="Futuristic Fusion AI Banner" />
+</div>
 
 # JOSIAH BENIEL RJ
 
