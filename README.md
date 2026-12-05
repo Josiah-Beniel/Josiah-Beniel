@@ -32,69 +32,114 @@ I enjoy connecting software engineering with AI to create useful, scalable, and 
 
 ---
 
-## ◈ 02 — TECHNOLOGY CONSTELLATION
+## ◈ 02 — THE ENGINEERING MATRIX
 
-### Programming Languages & Web Foundations
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-101020?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
-  <img src="https://img.shields.io/badge/Python-101020?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/JavaScript-101020?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-101020?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/SQL-101020?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/HTML5-101020?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-101020?style=for-the-badge&logo=css3&logoColor=1572B6" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,45:171B3A,100:062D3A&height=110&section=header&text=TECH%20STACK&fontSize=34&fontColor=E8F7FF&animation=fadeIn&fontAlignY=55&desc=LANGUAGES%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20INTELLIGENCE&descSize=12&descAlignY=80&descColor=73E8F7" width="100%" alt="Technology stack banner" />
+
+### BUILDING ACROSS THE FULL STACK — FROM CODE TO INTELLIGENCE
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2200&pause=700&color=55DDF5&center=true&vCenter=true&width=650&lines=01+%2F+PROGRAMMING;02+%2F+DATA+%26+DATABASES;03+%2F+FULL-STACK+ENGINEERING;04+%2F+AI+%26+INTELLIGENT+SYSTEMS" alt="Animated technology categories" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/01-PROGRAMMING-101827?style=flat-square&labelColor=101827&color=00CFE8" />
+
+**Languages & Web Foundations**
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html,css&theme=dark" width="100%" alt="Java, Python, JavaScript, TypeScript, HTML and CSS" />
+
+<p>
+<img src="https://img.shields.io/badge/SQL-Query_Language-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
 
-### Databases & Connectivity
+<sub>Core programming, scripting, typed JavaScript and modern web foundations.</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PostgreSQL-101020?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/MySQL-101020?style=for-the-badge&logo=mysql&logoColor=4479A1" />
-  <img src="https://img.shields.io/badge/JDBC-101020?style=for-the-badge&logo=java&logoColor=ED8B00" />
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/02-DATA_SYSTEMS-101827?style=flat-square&labelColor=101827&color=8B7CFF" />
+
+**Databases & Connectivity**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" width="100%" alt="PostgreSQL and MySQL" />
+
+<p>
+<img src="https://img.shields.io/badge/JDBC-Java_Database_Connectivity-ED8B00?style=flat-square&logo=coffeescript&logoColor=white" />
 </p>
 
-### Frontend & Backend Development
+<sub>Relational data, SQL querying and Java-to-database connectivity.</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-101020?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Spring_Boot-101020?style=for-the-badge&logo=springboot&logoColor=6DB33F" />
-  <img src="https://img.shields.io/badge/REST_APIs-101020?style=for-the-badge&logo=fastapi&logoColor=009688" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-101020?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
-  <img src="https://img.shields.io/badge/Vite-101020?style=for-the-badge&logo=vite&logoColor=646CFF" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/03-FULL--STACK-101827?style=flat-square&labelColor=101827&color=00D6A3" />
+
+**Frontend & Backend Engineering**
+
+<img src="https://skillicons.dev/icons?i=react,spring,tailwind,vite&theme=dark" width="100%" alt="React, Spring, Tailwind CSS and Vite" />
+
+<p>
+<img src="https://img.shields.io/badge/REST-APIs-009688?style=flat-square&logo=fastapi&logoColor=white" />
 </p>
 
-### AI, Machine Learning & Intelligent Systems
+<sub>Building responsive interfaces, backend services and API-driven applications.</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine_Learning-101020?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
-  <img src="https://img.shields.io/badge/Deep_Learning-101020?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
-  <img src="https://img.shields.io/badge/Generative_AI-101020?style=for-the-badge&logo=openai&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/LLMs-101020?style=for-the-badge&logo=googlegemini&logoColor=8E75FF" />
-  <img src="https://img.shields.io/badge/RAG-101020?style=for-the-badge&logo=databricks&logoColor=FF3621" />
-  <img src="https://img.shields.io/badge/AI_Agents-101020?style=for-the-badge&logo=probot&logoColor=8D7CFF" />
-  <img src="https://img.shields.io/badge/PyTorch-101020?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
+</td>
+<td width="50%" valign="top">
+
+### <img src="https://img.shields.io/badge/04-INTELLIGENCE-101827?style=flat-square&labelColor=101827&color=FF8A65" />
+
+**AI, Machine Learning & Deep Learning**
+
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
+
+<p>
+<img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/LLMs-7C6CF2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-EA580C?style=flat-square&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_Agents-0EA5E9?style=flat-square&logo=probot&logoColor=white" />
 </p>
 
-### Developer Tools & Engineering
+<sub>Exploring model-driven applications, retrieval systems and agentic workflows.</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-101020?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/GitHub-101020?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/Docker-101020?style=for-the-badge&logo=docker&logoColor=2496ED" />
-  <img src="https://img.shields.io/badge/System_Design-101020?style=for-the-badge&logo=blueprint&logoColor=8D7CFF" />
-</p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-| Category | Technologies |
-|---|---|
-| Programming & Web | Java, Python, JavaScript, TypeScript, SQL, HTML5, CSS3 |
-| Databases | PostgreSQL, MySQL |
-| Java Connectivity | JDBC |
-| Frontend | React, Tailwind CSS, Vite |
-| Backend | Spring Boot, REST APIs |
-| AI & Data Science | Machine Learning, Deep Learning, Generative AI, PyTorch |
-| Intelligent Systems | LLMs, RAG, AI Agents, Multi-Agent Systems |
-| Tools & Engineering | Git, GitHub, Docker, System Design |
+### <img src="https://img.shields.io/badge/05-ENGINEERING_TOOLKIT-101827?style=flat-square&labelColor=101827&color=F5B942" />
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,docker&theme=dark" alt="Git, GitHub and Docker" />
+
+<img src="https://img.shields.io/badge/System_Design-Architecture_%26_Scalability-6D5CE8?style=flat-square&logo=blueprint&logoColor=white" />
+
+<sub>Version control · Containerization · Software architecture</sub>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### THE STACK IS A TOOLKIT. THE SYSTEM IS THE PRODUCT.
+
+<sub>Continuously learning, connecting disciplines, and turning ideas into working technology.</sub>
+
+</div>
 
 ---
 
