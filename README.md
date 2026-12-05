@@ -8,12 +8,12 @@
 
 # JOSIAH BENIEL RJ
 
-### AI & DATA SCIENCE ENGINEER · GENERATIVE AI · INTELLIGENT SYSTEMS
+### AI & DATA SCIENCE ENGINEER · AI ENGINEERING · FULL-STACK DEVELOPMENT
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=19&duration=2600&pause=800&color=8D7CFF&center=true&vCenter=true&width=780&lines=Exploring+Generative+AI+%26+LLMs;Building+RAG-powered+applications;Designing+Multi-Agent+AI+Systems;Engineering+intelligent+real-world+solutions" alt="Animated AI engineering tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=19&duration=2600&pause=800&color=8D7CFF&center=true&vCenter=true&width=780&lines=Building+with+Java+%26+Python;Developing+AI-powered+applications;Exploring+Generative+AI+%26+LLMs;Engineering+intelligent+real-world+solutions" alt="Animated engineering tagline" />
 
 [![GitHub](https://img.shields.io/badge/GITHUB-Explore-101020?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/Josiah-Beniel)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-101020?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/josiah-beniel-rj-47254532a?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-101020?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/josiah-beniel-rj-47254532a)
 [![Email](https://img.shields.io/badge/EMAIL-Contact-101020?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:rjjosiahbeniel@gmail.com)
 
 </div>
@@ -22,18 +22,51 @@
 
 ## ◈ 01 — ABOUT ME
 
-I am an Artificial Intelligence and Data Science student passionate about developing intelligent solutions through AI, machine learning, and data-driven technologies.
+I am an Artificial Intelligence and Data Science engineer focused on building intelligent applications and practical software solutions.
 
-I have a strong foundation in programming, analytical thinking, and software development, complemented by academic and project-based learning. My interests include Generative AI, Large Language Models, Retrieval-Augmented Generation, and AI agent architectures.
+My technical interests span Java development, web technologies, databases, machine learning, Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), and AI agent architectures.
 
-**Current direction:** Applying AI engineering concepts to practical projects and continuously growing as an AI professional.
+I enjoy connecting software engineering with AI to create useful, scalable, and user-focused systems.
+
+**Current direction:** AI engineering · Full-stack development · Intelligent systems
 
 ---
 
 ## ◈ 02 — TECHNOLOGY CONSTELLATION
 
+### Programming Languages & Web Foundations
+
 <p align="center">
+  <img src="https://img.shields.io/badge/Java-101020?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
   <img src="https://img.shields.io/badge/Python-101020?style=for-the-badge&logo=python&logoColor=FFD43B" />
+  <img src="https://img.shields.io/badge/JavaScript-101020?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/TypeScript-101020?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/SQL-101020?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/HTML5-101020?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS3-101020?style=for-the-badge&logo=css3&logoColor=1572B6" />
+</p>
+
+### Databases & Connectivity
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-101020?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/MySQL-101020?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+  <img src="https://img.shields.io/badge/JDBC-101020?style=for-the-badge&logo=java&logoColor=ED8B00" />
+</p>
+
+### Frontend & Backend Development
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-101020?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Spring_Boot-101020?style=for-the-badge&logo=springboot&logoColor=6DB33F" />
+  <img src="https://img.shields.io/badge/REST_APIs-101020?style=for-the-badge&logo=fastapi&logoColor=009688" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-101020?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+  <img src="https://img.shields.io/badge/Vite-101020?style=for-the-badge&logo=vite&logoColor=646CFF" />
+</p>
+
+### AI, Machine Learning & Intelligent Systems
+
+<p align="center">
   <img src="https://img.shields.io/badge/Machine_Learning-101020?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
   <img src="https://img.shields.io/badge/Deep_Learning-101020?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
   <img src="https://img.shields.io/badge/Generative_AI-101020?style=for-the-badge&logo=openai&logoColor=FFFFFF" />
@@ -41,18 +74,27 @@ I have a strong foundation in programming, analytical thinking, and software dev
   <img src="https://img.shields.io/badge/RAG-101020?style=for-the-badge&logo=databricks&logoColor=FF3621" />
   <img src="https://img.shields.io/badge/AI_Agents-101020?style=for-the-badge&logo=probot&logoColor=8D7CFF" />
   <img src="https://img.shields.io/badge/PyTorch-101020?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
+</p>
+
+### Developer Tools & Engineering
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-101020?style=for-the-badge&logo=git&logoColor=F05032" />
+  <img src="https://img.shields.io/badge/GitHub-101020?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Docker-101020?style=for-the-badge&logo=docker&logoColor=2496ED" />
   <img src="https://img.shields.io/badge/System_Design-101020?style=for-the-badge&logo=blueprint&logoColor=8D7CFF" />
 </p>
 
-| Focus area | Skills from my resume |
+| Category | Technologies |
 |---|---|
-| Programming | Python | Java | 
-| Artificial Intelligence | Machine Learning, Deep Learning, Generative AI |
-| Language Models | Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) |
-| Intelligent Systems | AI Agents, Multi-Agent Systems |
-| Frameworks & Tools | PyTorch, Docker |
-| Engineering | System Design |
+| Programming & Web | Java, Python, JavaScript, TypeScript, SQL, HTML5, CSS3 |
+| Databases | PostgreSQL, MySQL |
+| Java Connectivity | JDBC |
+| Frontend | React, Tailwind CSS, Vite |
+| Backend | Spring Boot, REST APIs |
+| AI & Data Science | Machine Learning, Deep Learning, Generative AI, PyTorch |
+| Intelligent Systems | LLMs, RAG, AI Agents, Multi-Agent Systems |
+| Tools & Engineering | Git, GitHub, Docker, System Design |
 
 ---
 
@@ -82,7 +124,7 @@ An intelligent agriculture platform designed to assist farmers with smart farmin
 - Multilingual voice interaction for accessibility.
 - Focuses on crop intelligence and smart farming.
 
-**Repository:** [Agrinex Final Project](https://github.com/Josiah-Beniel/AgriNex-Final-Project)
+**Repository:** [AgriNex Final Project](https://github.com/Josiah-Beniel/AgriNex-Final-Project)
 
 ---
 
@@ -91,20 +133,10 @@ An intelligent agriculture platform designed to assist farmers with smart farmin
 ### TWO PROJECTS. ONE VISION. INTELLIGENT INNOVATION.
 
 </div>
----
-
-## ◈ 04 — MORE FROM MY GITHUB
-
-A few additional public repositories from my account:
-
-| Repository | Open |
-|---|---|
-| Console-Based Auction Platform | [View repository](https://github.com/Josiah-Beniel/CONSOLE-BASED-AUCTION-PLATFORM-) |
-| JDBC Basics | [View repository](https://github.com/Josiah-Beniel/JDBC_basics) |
 
 ---
 
-## ◈ 05 — GITHUB SIGNALS
+## ◈ 04 — GITHUB SIGNALS
 
 <div align="center">
 
@@ -120,7 +152,7 @@ A few additional public repositories from my account:
 
 ---
 
-## ◈ 06 — EDUCATION
+## ◈ 05 — EDUCATION
 
 **B.Tech — Artificial Intelligence & Data Science**  
 Karpagam College of Engineering · 2024–2028  
@@ -136,7 +168,7 @@ Score: **81%**
 
 ---
 
-## ◈ 07 — CERTIFICATIONS
+## ◈ 06 — CERTIFICATIONS
 
 - Machine Learning and Image Processing
 - FSP Acquiring Data — FutureSkills Prime
@@ -146,7 +178,7 @@ Score: **81%**
 
 ---
 
-## ◈ 08 — LANGUAGES
+## ◈ 07 — LANGUAGES
 
 | Language | Proficiency |
 |---|---|
@@ -156,12 +188,12 @@ Score: **81%**
 
 ---
 
-## ◈ 09 — LET'S CONNECT
+## ◈ 08 — LET'S CONNECT
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-101020?style=for-the-badge&logo=github)](https://github.com/Josiah-Beniel)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101020?style=for-the-badge&logo=linkedin)]([https://acesse.one/xtja1hw](https://www.linkedin.com/in/josiah-beniel-rj-47254532a?utm_source=share_via&utm_content=profile&utm_medium=member_android))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101020?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/josiah-beniel-rj-47254532a)
 [![Email](https://img.shields.io/badge/Email-Say_Hello-101020?style=for-the-badge&logo=gmail)](mailto:rjjosiahbeniel@gmail.com)
 
 ### `IMAGINE → ENGINEER → INNOVATE`
