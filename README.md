@@ -34,7 +34,7 @@ I have a strong foundation in programming, analytical thinking, and software dev
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-101020?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src=https://thumb.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/960px-Java_programming_language_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"/>
+  <img src=https://img.shields.io/badge/Java-101020?style=for-the-badge&logo=java&logo=8E75FF" />
   <img src="https://img.shields.io/badge/Machine_Learning-101020?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
   <img src="https://img.shields.io/badge/Deep_Learning-101020?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
   <img src="https://img.shields.io/badge/Generative_AI-101020?style=for-the-badge&logo=openai&logoColor=FFFFFF" />
