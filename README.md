@@ -161,7 +161,7 @@ Score: **81%**
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-101020?style=for-the-badge&logo=github)](https://github.com/Josiah-Beniel)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101020?style=for-the-badge&logo=linkedin)](https://acesse.one/xtja1hw)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-101020?style=for-the-badge&logo=linkedin)]([https://acesse.one/xtja1hw](https://www.linkedin.com/in/josiah-beniel-rj-47254532a?utm_source=share_via&utm_content=profile&utm_medium=member_android))
 [![Email](https://img.shields.io/badge/Email-Say_Hello-101020?style=for-the-badge&logo=gmail)](mailto:rjjosiahbeniel@gmail.com)
 
 ### `IMAGINE → ENGINEER → INNOVATE`
